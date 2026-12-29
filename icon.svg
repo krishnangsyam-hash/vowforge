@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="70%"><stop offset="0" stop-color="#3a1c0a"/><stop offset="0.55" stop-color="#170c06"/><stop offset="1" stop-color="#0b0705"/></radialGradient>
+    <linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="0.55" stop-color="#ff9a3c"/><stop offset="1" stop-color="#e8590c"/></linearGradient>
+    <linearGradient id="in" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffbe8"/><stop offset="1" stop-color="#ffc56b"/></linearGradient>
+    <linearGradient id="an" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a6a60"/><stop offset="0.18" stop-color="#4a3f39"/><stop offset="1" stop-color="#231c18"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <ellipse cx="256" cy="300" rx="170" ry="40" fill="#ff7a1a" opacity="0.18"/>
+  <g filter="url(#glow)">
+    <path fill="url(#fl)" d="M256 92 C 304 156 348 188 328 248 C 316 282 290 296 256 296 C 222 296 196 282 184 248 C 168 204 204 178 216 136 C 234 168 240 184 252 196 C 264 158 264 126 256 92 Z"/>
+    <path fill="url(#in)" d="M258 178 C 282 214 298 232 288 260 C 282 278 270 286 256 286 C 240 286 228 278 223 262 C 217 240 236 226 242 206 C 250 220 254 228 260 232 C 266 214 266 198 258 178 Z"/>
+  </g>
+  <circle cx="352" cy="150" r="7" fill="#ffd08a"/>
+  <circle cx="168" cy="122" r="5" fill="#ffd08a"/>
+  <circle cx="378" cy="214" r="4" fill="#ffb05c"/>
+  <path fill="url(#an)" stroke="#ffa94d" stroke-opacity="0.55" stroke-width="3" d="M86 296 L384 296 Q426 296 426 326 L426 334 L334 334 L304 362 L304 386 L358 386 L358 414 L154 414 L154 386 L208 386 L208 362 L178 334 L146 334 Q104 322 86 296 Z"/>
+  <rect x="150" y="296" width="276" height="6" fill="#ffc98a" opacity="0.7"/>
+</svg>
